@@ -30,6 +30,10 @@ The titles, channels and artwork in these pictures are made up.
 
 ## Install
 
+### Android TV, with the Downloader app
+
+Open **Downloader by AFTVnews**, enter the code **8108744** and choose Go. The code always gives the latest version.
+
 ### Android TV, phone or tablet (Android 6 or later)
 
 1. Download `LUMIO-2.0.0-Android.apk` from [Releases](../../releases/latest). It is the same file for all of them.
