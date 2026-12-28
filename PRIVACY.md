@@ -1,6 +1,6 @@
 # Privacy
 
-Last changed: 27 December 2026
+Last changed: 28 December 2026
 
 LUMIO has no ads, no analytics and no tracking. You can use all of its player without an account.
 
@@ -24,6 +24,7 @@ Google processes this data for us, and may do so outside your country. See [Fire
 
 ## Other services
 
+- **Radio** asks radio-browser.info for its list of stations when you open the page. When you play a station, LUMIO tells the directory which one, because that is how it orders them by popularity. The station itself, and the server that has its logo, see your IP address. Your favorite and recent stations stay on your device.
 - **Skip intro** is off until you turn it on. It then asks introdb.app about each episode you play, by its IMDb number.
 - **Voice search** uses the speech service of your Android device.
 - **Donations** happen on Ko-fi, under its own privacy policy. LUMIO never sees your payment details.

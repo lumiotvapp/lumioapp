@@ -4,7 +4,8 @@ Copyright (c) 2026 LUMIO. All rights reserved.
 1. You may install and use LUMIO for free, on as many devices as you like.
 2. You may share the original files, unchanged and free of charge. You may not sell them, change them, or publish
    changed copies under the name LUMIO.
-3. LUMIO comes without content. You are responsible for what you add to it, and for having the right to watch it.
+3. LUMIO comes without TV channels, movies or series. You are responsible for what you add to it, and for having the right
+   to watch it. The Radio page lists stations from a public directory: they belong to their owners, not to LUMIO.
 4. LUMIO is provided "as is", without warranty of any kind. As far as the law allows, its maker is not liable for any
    damage from using it.
 5. The open source parts of LUMIO keep their own licenses, listed in THIRD-PARTY.txt. Nothing here limits the rights
